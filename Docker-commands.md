@@ -25,3 +25,20 @@ docker start <container-id>
 ### Command to explore  container file system:
 docker exec -i -t 665b4a1e17b6 /bin/bash
 
+### To initialize docker swarm:
+docker swarm init
+
+### To run docker service using compose:
+docker stack deploy -c docker-compose.yml <service-name>
+
+### To list docker service:
+docker service ls
+
+### Lists docker service tasks:
+docker service ps getstartedlab_web
+
+### Bring down app:
+docker stack rm getstartedlab
+
+### down the swarm.
+docker swarm leave --force
