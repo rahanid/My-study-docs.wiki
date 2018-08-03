@@ -1,4 +1,4 @@
-### Build an image:
+# ### Build an image:
 docker build . -t mypdtimg:0.1
 
 ### Tag an image to a repo:
