@@ -1,0 +1,27 @@
+### Build an image:
+docker build . -t mypdtimg:0.1
+
+### Tag an image to a repo:
+docker tag local-image:tagname reponame:tagname
+
+### Push an image to repo:
+docker push reponame:tagname
+
+Force delete an image:
+docker rmi -f mypdtimg:1.2
+
+Remove a container:
+Docker rm <containerid>
+
+Command to run an application on specific port:
+docker run -p <host-port>:<container-port> <img_name>
+
+Command to run  a container on specific port at background with name:
+docker run --name <name>-d -p <host-port>:<cont-port> <imgname>
+
+Command to run an application in detached mode:
+docker start <container-id>
+
+Command to explore  container file system:
+docker exec -i -t 665b4a1e17b6 /bin/bash
+
