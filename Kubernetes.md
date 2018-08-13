@@ -6,3 +6,11 @@
 *  This location may not be in your shell’s PATH variable, so you may need to type the full path of the command or add it to the PATH. 
 *  Test the command by listing the available nodes:
      kubectl get nodes
+
+**Kubernetes for windows:**
+* Command to get kubernetes contexts
+     kubectl config get-contexts
+* To enable a particular context:
+    kubectl config use-context "docker-for-desktop"
+* TO enable dashboard:
+   kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/master/src/deploy/alternative/kubernetes-dashboard.yaml
