@@ -7,6 +7,7 @@
 *  Test the command by listing the available nodes:
      kubectl get nodes
 
+
 **Kubernetes for windows:**
 * Command to get kubernetes contexts
      kubectl config get-contexts
@@ -14,3 +15,7 @@
     kubectl config use-context "docker-for-desktop"
 * TO enable dashboard:
    kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/master/src/deploy/alternative/kubernetes-dashboard.yaml
+
+**Commands:**
+* Create a job              kubectl create –f py.yaml
+* check job status          kubectl describe jobs/py
