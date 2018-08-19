@@ -19,3 +19,6 @@
 **Commands:**
 * Create a job              kubectl create –f py.yaml
 * check job status          kubectl describe jobs/py
+
+**Link to understand kubernetes Hierarchy:**
+https://medium.com/google-cloud/kubernetes-101-pods-nodes-containers-and-clusters-c1509e409e16
