@@ -1,5 +1,8 @@
 ### Build an image:
-docker build . -t mypdtimg:0.1
+docker build . -t mypdtimg:0.1  (frequent)
+
+### To run a container based on image
+docker run -d -p <hostport>:<containerport> --name <containername> <imagename>
 
 ### Tag an image to a repo:
 docker tag local-image:tagname reponame:tagname
