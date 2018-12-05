@@ -46,6 +46,9 @@ docker stack rm getstartedlab
 ### down the swarm.
 docker swarm leave --force
 
+### up mysql image as container with password
+docker run f991c20cb508 -e MYSQL_ROOT_PASSWORD=root
+
 docker stack ls                                            # List stacks or apps
 docker stack deploy -c <composefile> <appname>  # Run the specified Compose file
 docker service ls                 # List running services associated with an app
